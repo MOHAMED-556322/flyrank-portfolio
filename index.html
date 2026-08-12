@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Omar Samy | Software Engineer</title>
+    <title>Software Engineer Portfolio</title>
     <style>
         body {
             margin: 0;
@@ -16,44 +16,48 @@
             align-items: center;
             height: 100vh;
             text-align: center;
+            cursor: pointer;
+            user-select: none;
         }
         .container {
             background-color: #1e293b;
-            padding: 30px;
+            padding: 40px;
             border-radius: 12px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            transition: transform 0.2s ease;
+        }
+        .container:active {
+            transform: scale(0.98);
         }
         h1 {
             font-size: 2rem;
-            margin-bottom: 1.5rem;
-            min-height: 48px;
+            margin-bottom: 0.5rem;
+            color: #38bdf8;
         }
-        button {
-            background-color: #2563eb;
-            color: white;
-            border: none;
-            padding: 12px 24px;
+        p {
+            color: #94a3b8;
             font-size: 1rem;
-            border-radius: 6px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: background 0.3s;
+            margin: 0;
         }
-        button:hover {
-            background-color: #1d4ed8;
+        .hint {
+            margin-top: 15px;
+            font-size: 0.85rem;
+            color: #64748b;
         }
     </style>
 </head>
-<body>
+<body onclick="showName()">
 
     <div class="container">
-        <h1 id="textName">Omar Samy</h1>
-        <button onclick="changeName()">اضغط هنا</button>
+        <h1 id="mainTitle">Empty but Live</h1>
+        <p id="subTitle">Ready for Build Week</p>
+        <p class="hint">(إضغط في أي مكان في الشاشة)</p>
     </div>
 
     <script>
-        function changeName() {
-            document.getElementById("textName").innerText = "محمد فتحي";
+        function showName() {
+            document.getElementById("mainTitle").innerText = "Mohamed Fathy Neamatallah";
+            document.getElementById("subTitle").innerText = "Software Engineer";
         }
     </script>
 
